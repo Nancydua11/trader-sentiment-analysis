@@ -1,0 +1,54 @@
+{
+  "fear_vs_greed_pnl": {
+    "welch_t_stat": 0.7429643782970919,
+    "welch_p_value": 0.457611180784943,
+    "mannwhitney_u_stat": 440966.0,
+    "mannwhitney_p_value": 0.061826269243103936,
+    "significant_at_0.05": false,
+    "cohens_d": 0.03462791855487931,
+    "bootstrap_95ci_diff_means": [
+      -1682.0556948650233,
+      3782.7411275431923
+    ],
+    "n_fear": 790,
+    "n_greed": 1174,
+    "note": "Welch t-test compares means (sensitive to the large right-skew/outliers in daily PnL); Mann-Whitney U compares distributions/medians and is more robust to the heavy tails typical of trading PnL. The bootstrap CI shows the 95% plausible range for (Fear mean - Greed mean); it straddles zero, consistent with the non-significant p-value."
+  },
+  "high_vs_low_exposure_pnl_overall": {
+    "welch_t_stat": 1.5876756646835606,
+    "welch_p_value": 0.11259655839811006,
+    "significant_at_0.05": false,
+    "cohens_d": 0.07489717205642511,
+    "bootstrap_95ci_diff_means": [
+      -401.05565433124883,
+      4878.042776828267
+    ],
+    "n_high": 852,
+    "n_low": 1488
+  },
+  "high_vs_low_exposure_pnl_fear_days_only": {
+    "welch_t_stat": 2.575911641871614,
+    "welch_p_value": 0.010388457452187631,
+    "significant_at_0.05": true,
+    "cohens_d": 0.22422004647929064,
+    "bootstrap_95ci_diff_means": [
+      2145.787175015198,
+      12716.34411620978
+    ],
+    "n_high": 296,
+    "n_low": 494,
+    "note": "This is the specific comparison Strategy Rule 1 is based on \u2014 check n, p, and CI here carefully."
+  },
+  "frequent_vs_infrequent_pnl_overall": {
+    "welch_t_stat": 2.270188139581899,
+    "welch_p_value": 0.023315174509057034,
+    "significant_at_0.05": true,
+    "cohens_d": 0.09831542395107798,
+    "bootstrap_95ci_diff_means": [
+      465.54492855349247,
+      5189.152123040931
+    ],
+    "n_frequent": 1034,
+    "n_infrequent": 1306
+  }
+}

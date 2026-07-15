@@ -1,0 +1,49 @@
+{
+  "trades_shape": [
+    211224,
+    16
+  ],
+  "fg_shape": [
+    2644,
+    4
+  ],
+  "trades_missing": {
+    "Account": 0,
+    "Coin": 0,
+    "Execution Price": 0,
+    "Size Tokens": 0,
+    "Size USD": 0,
+    "Side": 0,
+    "Timestamp IST": 0,
+    "Start Position": 0,
+    "Direction": 0,
+    "Closed PnL": 0,
+    "Transaction Hash": 0,
+    "Order ID": 0,
+    "Crossed": 0,
+    "Fee": 0,
+    "Trade ID": 0,
+    "Timestamp": 0
+  },
+  "fg_missing": {
+    "timestamp": 0,
+    "value": 0,
+    "classification": 0,
+    "date": 0
+  },
+  "trades_duplicates": 0,
+  "fg_duplicates": 0,
+  "unmatched_dates": 6,
+  "metrics_note": "No explicit 'leverage' field exists in the raw Hyperliquid export. We use Size USD (trade notional) as the primary exposure metric and Size USD / |Start Position| as a leverage-style exposure proxy.",
+  "walk_forward_accuracy_mean": 0.6840913306950285,
+  "walk_forward_accuracy_std": 0.058249218242997995,
+  "random_split_accuracy_for_comparison": 0.6307692307692307,
+  "model_accuracy": 0.6057692307692307,
+  "archetype_silhouette_scores": {
+    "2": 0.5365544917095552,
+    "3": 0.24029999466388832,
+    "4": 0.22973899138309065,
+    "5": 0.248835247706584
+  },
+  "archetype_selected_k": 2
+}
